@@ -5,7 +5,6 @@ const userData=[{
     name:"Aarushi",
     age:21
 }];
-
 const port=3000;
 const app=express();   // create app is used to act as a instance for express.
 app.use(express.json());
@@ -15,7 +14,6 @@ app.listen(port,()=>{
 //using get
 app.get("/msg",(req,res)=>{
     res.end("Welcome to the express");
-
 });
 app.get("/user",(req,res)=>{
     res.end(JSON.stringify(userData));
@@ -87,5 +85,4 @@ app.get("/userbyid/:id",(req,res)=>{
     catch(err){
         console.log("error",err);
     }
-
 });
